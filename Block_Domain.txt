@@ -5615,3 +5615,5 @@ sslip.io
 *.advancedfences.com
 veriffication-redirect.com
 *.api2.cursor.sh
+*.anysphere.inc
+*.cursor.com
