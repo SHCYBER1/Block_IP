@@ -5614,3 +5614,4 @@ xcai.pro
 sslip.io
 *.advancedfences.com
 veriffication-redirect.com
+*.api2.cursor.sh
