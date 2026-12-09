@@ -105,3 +105,6 @@ Index-xx3.mathieu-renon-lachal-org-s-account.workers.dev
 index-uk3.arianewman33-proton-me-s-account.workers.dev
 www.vranet.site
 www.glitter.io/guides/cdb21b00-a14b-4313-96fb-7612f4c33538
+*38.33.137.165:30858/Wmdrb
+*/Swagger/Display/ver2/v9.26/cloud/2A8GE
+*/Swagger/Define/ver2/v4.01/cloud/XLNZ7
