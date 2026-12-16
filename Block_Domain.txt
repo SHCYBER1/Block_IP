@@ -5617,3 +5617,4 @@ veriffication-redirect.com
 *.api2.cursor.sh
 *.anysphere.inc
 *.cursor.com
+gitlab.com/api/v4/projects/90103093/repository/files/yordsneem.kwq/raw?ref=main
