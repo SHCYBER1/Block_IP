@@ -5628,3 +5628,7 @@ pinggy.io
 ntfy.sh
 dnslog.cn
 httpbingo.org
+clientsettingscdn.roblox.com
+apis.roblox.com
+setup.rbxcdn.com
+ecsv2.roblox.com
