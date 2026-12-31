@@ -5637,3 +5637,5 @@ cloudmint.blob.core.windows.net
 tracemesh.blob.core.windows.net
 devanvil.blob.core.windows.net
 servpackage.com
+zyklonpop.com
+wolf7.tattoo
